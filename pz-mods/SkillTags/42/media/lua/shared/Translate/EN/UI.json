@@ -1,0 +1,18 @@
+{
+    "UI_SkillTags_Title": "Crafting Uses: Skill Tags",
+    "UI_SkillTags_Description": "Shows which crafting skills use an item. Display only; changes nothing in the game.",
+    "UI_SkillTags_OptTooltip": "Show crafting uses in item tooltips",
+    "UI_SkillTags_OptTooltip_tooltip": "Adds a Crafting Uses section under the item tooltip.",
+    "UI_SkillTags_OptBadges": "Show skill badges on inventory items",
+    "UI_SkillTags_OptBadges_tooltip": "A small skill-coloured letter next to the item icon. + means several skills.",
+    "UI_SkillTags_OptCollapse": "Collapse common materials",
+    "UI_SkillTags_OptCollapse_tooltip": "Items used in 25 or more recipes show a single line until you hold Shift.",
+    "UI_SkillTags_OptOnlyMine": "Only show skills I have levels in",
+    "UI_SkillTags_OptOnlyMine_tooltip": "Hide skills where your level is 0. General uses are always shown.",
+    "UI_SkillTags_OptExpand": "Always show the full recipe list",
+    "UI_SkillTags_OptExpand_tooltip": "Same as always holding Shift.",
+    "UI_SkillTags_OptMutie": "Hide Cooking when Mutie's Tooltips is active",
+    "UI_SkillTags_OptMutie_tooltip": "Mutie's Tooltips already lists food uses.",
+    "UI_SkillTags_OptHotkey": "Cycle skill highlight",
+    "UI_SkillTags_OptHotkey_tooltip": "Cycles through skills, then off. Items used by the chosen skill are tinted in inventory and loot panes."
+}
