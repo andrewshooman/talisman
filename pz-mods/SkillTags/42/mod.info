@@ -1,0 +1,7 @@
+name=Crafting Uses: Skill Tags
+id=SkillTags
+description=Shows what each item is used for in crafting, grouped by skill, in the item tooltip. Optional loot highlight and inventory badges. Display only, client side, no balance changes.
+author=SkillTags contributors
+modversion=0.1.0
+versionMin=42.22.0
+category=interface
