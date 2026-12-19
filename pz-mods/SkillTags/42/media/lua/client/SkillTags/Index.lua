@@ -138,10 +138,12 @@ local function recipeDisplayName(recipe)
     return tostring(recipe:getName())
 end
 
+-- ResourceType may not be exposed as a Lua global, so compare by name first.
 local function isItemInput(input)
     local rt = input:getResourceType()
     if rt == nil then return true end
-    return rt == ResourceType.Item or tostring(rt) == "Item"
+    if tostring(rt) == "Item" then return true end
+    return ResourceType ~= nil and rt == ResourceType.Item
 end
 
 local function indexCraftRecipe(recipe)
